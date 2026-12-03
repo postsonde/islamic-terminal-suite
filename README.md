@@ -1,4 +1,4 @@
-## ☪ Islamic Terminal Suite (Dracula Theme)
+## ☪ Islamic Terminal Suite
 > **⚡ RAW INTERFACE // postsonde·**<br>
 > A minimalist suite of Islamic terminal applications bundle built with Python & [Textual](https://textualize.io), styled in the [Dracula](https://draculatheme.com) dark theme.
 
